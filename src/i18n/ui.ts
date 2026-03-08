@@ -8,7 +8,7 @@ export const ui = {
   en: {
     'accessibility.skip-to-content': 'Skip to content',
 
-    'nav.home': 'Home',
+    'nav.home': 'Inicio',
     'nav.about': 'About',
     'nav.twitter': 'Twitter',
   },

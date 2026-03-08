@@ -1,0 +1,11 @@
+Model Information:
+* title:	Guitar Case
+* source:	https://sketchfab.com/3d-models/guitar-case-e6668d7311b74c75aece998b9cfb3283
+* author:	eBiesaga (https://sketchfab.com/eBiesaga)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Guitar Case" (https://sketchfab.com/3d-models/guitar-case-e6668d7311b74c75aece998b9cfb3283) by eBiesaga (https://sketchfab.com/eBiesaga) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
